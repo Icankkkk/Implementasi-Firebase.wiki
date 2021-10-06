@@ -6,7 +6,7 @@
 | Time | ver | author | Changes |
 | -----| --- | ------ | ------- |
 | 06-10-2021 | 0.0 | faisal | Initial Document |
-| 06-10-2021 | 0.1 | faisal | Pelengkapan Document |
+| 06-10-2021 | 0.1 | faisal | Membuat 2 branch baru untuk save/load `local` dan Save/load cloud `firebase` |
                                   
 
 ## Table of Content
@@ -105,7 +105,7 @@ Selected Implementation 1 yaitu firebase karena belum ada solusi lain atau penga
 
 ## 4. Technical Design
 ### 4.1. Class Diagram
-![]()
+![](https://github.com/Icankkkk/Implementasi-Firebase/blob/4aa6e900cff1438500df60fd09990dc599383019/wiki-image/classDoagram.png)
 
 ### 4.2. Activity Diagram
 ![](https://github.com/Icankkkk/Implementasi-Firebase/blob/34b8cf7df80e6372d41df78a6d0cc25164ca5ff0/wiki-image/diagramActivity.png)
