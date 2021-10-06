@@ -34,7 +34,8 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 | Users | tool | use |            
 | ----- | ---- | --- |
 | prog | `Unity Engine` | 2018.3.3f1 |          
-| prog | `Java SDK` | JDK & JRE 8 |             
+| prog | `Java SDK` | JDK & JRE 8 |
+| prog | `Visual Studio` | v.2017 |             
 | prog | `Firebase SDK` | -            
    
 ### 2.3. Engines & Middleware
