@@ -1,6 +1,8 @@
 
 # Technical Design Document
 `Incremental Game Dengan Firebase`
+### PDF version
+<a href='https://firebasestorage.googleapis.com/v0/b/dilo---incremental-game-18ef2.appspot.com/o/Class%20and%20Activity%20Diagram%2FTechnical%20Design%20Document.pdf?alt=media&token=bd046f0e-90bc-4047-81e0-e06b1c5ec38a'>Click to read or download PDF!</a>
 
 ## Content version history
 | Time | ver | author | Changes |
